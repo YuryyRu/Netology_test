@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="25379795-4652-460c-95a9-8d79236cb4e2">
+  <producedTypes>
+    <objectType typeId="ffcea8ec-7411-4073-bbeb-dfb9ac8213c2" valueTypeId="a92d190c-f916-49e0-8aff-98b81bfd013d"/>
+    <refType typeId="080b3eae-4709-4c12-895b-5c744d45e61c" valueTypeId="3edb9ea8-915a-4646-94b3-7e018d66cfef"/>
+    <selectionType typeId="120fab84-51d8-4c3e-8211-d6904066d574" valueTypeId="913703b0-2931-430c-a9d3-ede190b2ea6b"/>
+    <listType typeId="525a8e3a-f6a7-4e1b-9400-400b4cf43fe0" valueTypeId="286ed52e-6985-43a7-970f-797d1080af01"/>
+    <managerType typeId="20db50e9-c7e7-403a-bd3c-cff756ecb861" valueTypeId="28b28082-553d-4a82-a5cf-967e23dad6d3"/>
+  </producedTypes>
+  <name>Д_Должности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Д должности</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Д_Должности.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Д_Должности.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
